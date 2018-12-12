@@ -1,5 +1,5 @@
-## Dynamic Inventory
+### Dynamic Inventory
 TBD
 
-# Authentication
+### Authentication
 TBD

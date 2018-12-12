@@ -1,1 +1,5 @@
-# Google Cloud
+## Dynamic Inventory
+TBD
+
+# Authentication
+TBD
